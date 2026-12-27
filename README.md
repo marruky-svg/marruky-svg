@@ -34,13 +34,13 @@ Sequence alignment, SNP detection and resistance gene scanning. The HTTP servers
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/marruky-svg/FaturaPRO-cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/faturapro-dark.svg"><img src="assets/faturapro-light.svg" width="100%" alt="List of sequential invoices"></picture></a>
+<a href="https://github.com/marruky-svg/push_swap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/push_swap-dark.svg"><img src="assets/push_swap-light.svg" width="100%" alt="Two stacks sorting ten numbers"></picture></a>
 
-**[FaturaPRO](https://github.com/marruky-svg/FaturaPRO-cpp)**
+**[push_swap](https://github.com/marruky-svg/push_swap)**
 
-Invoicing REST API with sequential fiscal numbering, atomic stock updates and Portuguese NIF validation.
+Sorts integers with two stacks and eleven moves, choosing the algorithm by how disordered the input is. A 42 project built with gbaccell.
 
-<sub>C++17 · SQLite · CMake · Google Test</sub>
+<sub>C · Makefile</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/marruky-svg/A-maze-ing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a-maze-ing-dark.svg"><img src="assets/a-maze-ing-light.svg" width="100%" alt="Maze with its solution drawn"></picture></a>
@@ -58,7 +58,7 @@ Maze generator and solver, packaged as a reusable Python library. A 42 project b
 
 - **[java-http-server](https://github.com/marruky-svg/java-http-server)**: an HTTP/1.1 server in Java 21 with no dependencies, from TCP sockets to routing
 - **[CryptsShadow](https://github.com/marruky-svg/CryptsShadow)**: a 2D dungeon crawler in C++17 and SDL2, with game logic kept apart from rendering
-- **[push_swap](https://github.com/marruky-svg/push_swap)**: sorting with two stacks in C, choosing the algorithm by how disordered the input is (with gbaccell)
+- **[FaturaPRO](https://github.com/marruky-svg/FaturaPRO-cpp)**: an invoicing REST API in C++17 and SQLite, with sequential fiscal numbering and NIF validation
 - **42 in C**: [libft](https://github.com/marruky-svg/42_libft), [ft_printf](https://github.com/marruky-svg/42_printf), [get_next_line](https://github.com/marruky-svg/get_next_line)
 
 ## Tools
