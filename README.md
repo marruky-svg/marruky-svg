@@ -5,9 +5,17 @@
 <img src="assets/helix-light.webp" width="100%" alt="Elder Souza, backend and systems developer, Braga, Portugal">
 </picture>
 
-I studied Biomedical Sciences, then moved to software. I like building things from the bottom up to see how they work, which is why several of these projects have no framework underneath.
+## About me
 
-I'm finishing a programming course (CET TPSI) at IEFP Braga and working through the Common Core at **42 Porto**.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="From Biomedical Sciences, to software, to systems"></picture>
+
+I'm a developer in Braga, Portugal. My degree is in Biomedical Sciences, which is why there is DNA in my banner and genomics in two of the projects below.
+
+I moved to software because I like knowing how things work underneath. When I want to understand something, I build it: an HTTP server on raw sockets, JWT signing, sequence alignment.
+
+- **Now:** finishing a programming course (CET TPSI) at IEFP Braga and working through the Common Core at 42 Porto
+- **Learning:** system design, and Mojo for fun
+- **Away from the keyboard:** learning bossa nova on the guitar, slowly
 
 ## Projects
 
@@ -61,14 +69,9 @@ Maze generator and solver, packaged as a reusable Python library. A 42 project b
 - **[FaturaPRO](https://github.com/marruky-svg/FaturaPRO-cpp)**: an invoicing REST API in C++17 and SQLite, with sequential fiscal numbering and NIF validation
 - **42 in C**: [libft](https://github.com/marruky-svg/42_libft), [ft_printf](https://github.com/marruky-svg/42_printf), [get_next_line](https://github.com/marruky-svg/get_next_line)
 
-## Tools
+## My stack
 
-| Area | What I use |
-|:--|:--|
-| **Languages** | Java 21, C++17, C, Python, SQL |
-| **Backend** | Spring Boot, FastAPI, REST, JWT |
-| **Data** | PostgreSQL, pgvector, SQL Server, SQLite |
-| **Tooling** | Docker, Git, CMake, Maven |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Languages: Java 21, C++17, C, Python, SQL. Backend: Spring Boot, FastAPI, REST, JWT. Data: PostgreSQL, pgvector, SQL Server, SQLite. Tooling: Docker, Git, CMake, Maven."></picture>
 
 ## Contact
 
