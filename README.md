@@ -1,4 +1,9 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Elder Souza, backend and systems developer, Braga, Portugal"></picture>
+<picture>
+<source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/helix-dark-still.png">
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/helix-light-still.png">
+<source media="(prefers-color-scheme: dark)" srcset="assets/helix-dark.webp">
+<img src="assets/helix-light.webp" width="100%" alt="Elder Souza, backend and systems developer, Braga, Portugal">
+</picture>
 
 I studied Biomedical Sciences, then moved to software. I like building things from the bottom up to see how they work, which is why several of these projects have no framework underneath.
 
@@ -74,6 +79,6 @@ Maze generator and solver, packaged as a reusable Python library. A 42 project b
 
 <br>
 
-It is a DNA sequencing trace. Read each base as two bits (`A=00 C=01 G=10 T=11`): four bases make one byte, and the bytes are ASCII. `CACC` is `0x45`, the letter E.
+It is a DNA double helix that spells my name. Read each base as two bits (`A=00 C=01 G=10 T=11`): four bases make one byte, and the bytes are ASCII. `CACC` is `0x45`, the letter E. The highlight reads one byte at a time.
 
 </details>
